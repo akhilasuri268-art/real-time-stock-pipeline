@@ -1,7 +1,7 @@
 # 📈 Real-Time Stock Analytics Pipeline
 
-[![CI/CD Pipeline](https://github.com/YOUR_USERNAME/real-time-stock-pipeline/workflows/CI/CD%20Pipeline/badge.svg)](https://github.com/YOUR_USERNAME/real-time-stock-pipeline/actions)
-[![Docker Build](https://github.com/YOUR_USERNAME/real-time-stock-pipeline/workflows/Docker%20Build%20and%20Push/badge.svg)](https://github.com/YOUR_USERNAME/real-time-stock-pipeline/actions)
+[![CI/CD Pipeline](https://github.com/akhilasuri268-art/real-time-stock-pipeline/workflows/CI/CD%20Pipeline/badge.svg)](https://github.com/akhilasuri268-art/real-time-stock-pipeline/actions)
+[![Docker Build](https://github.com/akhilasuri268-art/real-time-stock-pipeline/workflows/Docker%20Build%20and%20Push/badge.svg)](https://github.com/akhilasuri268-art/real-time-stock-pipeline/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
